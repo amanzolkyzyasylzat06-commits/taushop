@@ -254,3 +254,125 @@ footer{
 .cart-order{width:100%;background:#20b75a!important}
 .cart-clear{width:100%;margin-top:8px;background:none;color:#888;font-size:13px}
 @media(max-width:600px){.banner-inner{flex-direction:column;text-align:center;padding:20px;gap:14px}.banner-logo{width:90px;height:90px}.banner-text h2{font-size:28px}}
+.footer-official{margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15)}
+.footer-official-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px;max-width:1100px;margin:0 auto;padding:0 20px;text-align:left}
+.footer-official-grid h4{font-size:15px;margin:0 0 12px;color:#fff}
+.footer-official-grid p{margin:0 0 8px;font-size:14px;opacity:.85}
+.footer-official-grid a{display:block;color:#fff;opacity:.85;text-decoration:none;font-size:14px;margin-bottom:8px}
+.footer-official-grid a:hover{opacity:1;text-decoration:underline}
+.footer-site{display:inline-block!important;margin-top:10px;background:#fff;color:#8e1835!important;padding:8px 14px;border-radius:20px;font-weight:800;opacity:1!important}
+@media(max-width:760px){.footer-official-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.footer-official-grid{grid-template-columns:1fr}}
+/* ИИ-ПОМОЩНИК */
+.chat{width:min(360px,92vw);padding:0;overflow:hidden}
+.chat-top{display:flex;gap:10px;align-items:center;background:#8e1835;color:#fff;padding:14px}
+.chat-top img{width:40px;height:40px;background:#fff;border-radius:10px;padding:3px;object-fit:contain}
+.chat-top div{flex:1;display:flex;flex-direction:column}
+.chat-top span{font-size:11px;opacity:.8}
+.chat-top button{background:none;color:#fff;font-size:16px}
+.chat-msgs{height:260px;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#faf7f5}
+.msg{padding:10px 12px;border-radius:14px;font-size:14px;line-height:1.4;max-width:85%}
+.bot-msg{background:#fff;align-self:flex-start;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.user-msg{background:#8e1835;color:#fff;align-self:flex-end}
+.chat-quick{display:flex;flex-wrap:wrap;gap:6px;padding:10px;background:#fff}
+.chat-quick button{background:#f4f1ef;border-radius:20px;padding:7px 10px;font-size:12px}
+.chat-input{display:flex;gap:8px;padding:10px;background:#fff;border-top:1px solid #eee}
+.chat-input input{flex:1;border:1px solid #ddd;border-radius:20px;padding:10px 14px;outline:none}
+.chat-input button{width:40px;height:40px;border-radius:50%;background:#8e1835;color:#fff;font-size:16px}
+.chat-wa{display:block;text-align:center;font-size:12px;color:#20b75a;padding:8px;text-decoration:none;background:#f0fff4}
+.docs-demo.is-active #text-splittext-textsplitter-settings-accessible .docs-demo-template {
+  opacity: 0;
+}
+
+#text-splittext-textsplitter-settings-accessible .large.row {
+  perspective: 600px;
+}
+
+#text-splittext-textsplitter-settings-accessible .text-xl {
+  transform-style: preserve-3d;
+}
+/* АНИМАЦИЯ: СОЗДАЕМ ЛИДЕРОВ НОВОГО ПОКОЛЕНИЯ */
+#text-splittext-textsplitter-settings-accessible .docs-demo-template {
+  opacity: 0;
+}
+
+#text-splittext-textsplitter-settings-accessible .large.row {
+  perspective: 600px;
+}
+
+#text-splittext-textsplitter-settings-accessible .text-xl {
+  transform-style: preserve-3d;
+}
+
+/* ТВОЯ ФРАЗА */
+.leaders {
+  text-align: center;
+  padding: 42px 20px 10px;
+  overflow: hidden;
+}
+
+.leaders-title {
+  font-size: clamp(32px, 6vw, 64px);
+  line-height: 1.05;
+  font-weight: 900;
+  color: #1a0f14;
+  margin: 0;
+  perspective: 600px;
+}
+
+.leaders-title .word {
+  display: inline-block;
+  margin: 0 8px;
+  opacity: 0;
+  transform: translateY(60px) rotateX(-90deg);
+  transform-origin: 50% 100%;
+  transform-style: preserve-3d;
+  animation: tauWordIn .9s cubic-bezier(.2,.8,.2,1) forwards;
+}
+
+.leaders-title .word:nth-child(1) { animation-delay: .1s; }
+.leaders-title .word:nth-child(2) { animation-delay: .3s; }
+.leaders-title .word:nth-child(3) { animation-delay: .5s; }
+.leaders-title .word:nth-child(4) { animation-delay: .7s; }
+
+.leaders-title .accent {
+  background: linear-gradient(90deg, #8e1835, #5a3a5a, #101d3c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.leaders-sub {
+  margin: 12px 0 0;
+  color: #8a8a9a;
+  font-size: 15px;
+  opacity: 0;
+  animation: tauFadeIn 1s .9s forwards;
+}
+
+@keyframes tauWordIn {
+  to { opacity: 1; transform: translateY(0) rotateX(0); }
+}
+
+@keyframes tauFadeIn {
+  to { opacity: 1; }
+}
+.leaders{text-align:center;padding:42px 20px 10px;overflow:hidden}
+.leaders-title{font-size: clamp(32px, 6vw, 64px);line-height:1.05;font-weight:900;color:#1a0f14;margin:0}
+.leaders-title .word{display:inline-block;margin:0 8px;opacity:0;transform:translateY(60px);animation:tauWordIn .9s forwards}
+.leaders-title .word:nth-child(1){animation-delay:.1s}
+.leaders-title .word:nth-child(2){animation-delay:.3s}
+.leaders-title .word:nth-child(3){animation-delay:.5s}
+.leaders-title .word:nth-child(4){animation-delay:.7s}
+.leaders-title .accent{background:linear-gradient(90deg,#8e1835,#101d3c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.leaders-sub{margin:12px 0 0;color:#8a8a9a;font-size:15px}
+@keyframes tauWordIn{to{opacity:1;transform:translateY(0)}}
+/* МЕЛКИЙ ШРИФТ ДЛЯ ДОСТАВКИ / ОПЛАТЫ / ВОЗВРАТА */
+#delivery, #returns{padding:20px 20px;max-width:800px}
+#delivery h2, #returns h2{font-size:15px !important}
+#delivery .section-head p, #returns .section-head p{font-size:11px !important}
+#delivery .eyebrow, #returns .eyebrow{font-size:9px !important}
+#delivery .info-card, #returns .info-card{padding:10px 12px;border-radius:10px}
+#delivery .info-card h3, #returns .info-card h3{font-size:12px !important;margin-bottom:6px}
+#delivery .info-card p, #returns .info-card p{font-size:11px !important;line-height:1.4;margin:4px 0}
+#delivery .info-card .btn, #returns .info-card .btn{font-size:11px !important;padding:7px 10px}

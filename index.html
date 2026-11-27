@@ -7,12 +7,12 @@
   <title>TAU Store — Туран-Астана</title>
   <link rel="icon" href="logo.png">
   <link rel="stylesheet" href="style.css">
+  <style>html{scroll-behavior:smooth} .review-modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:999;align-items:center;justify-content:center;padding:16px} .review-modal.show{display:flex} .review-box{background:#fff;width:min(480px,100%);border-radius:18px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.25)} .review-box h3{margin:0 0 12px;font-size:20px} .review-box input,.review-box textarea,.review-box select{width:100%;border:1px solid #ddd;border-radius:12px;padding:11px 13px;margin:6px 0;font-size:14px;font-family:inherit;outline:none;box-sizing:border-box} .review-box textarea{min-height:90px;resize:vertical} .stars-input{display:flex;gap:6px;font-size:28px;cursor:pointer;margin:6px 0} .stars-input span{color:#ddd;transition:.15s} .stars-input span.on{color:#f5b301} .review-actions{display:flex;gap:10px;margin-top:12px} .review-actions .btn{flex:1;text-align:center;justify-content:center} .btn-gray{background:#eee;color:#333} .review-date{font-size:11px;color:#999} .review-del{background:none;color:#bbb;font-size:12px;float:right} </style>
 </head>
 <body>
   <div class="topbar"><span>Официальный магазин Туран-Астана · Доставка по Казахстану</span><a href="https://wa.me/77788673504" target="_blank" rel="noopener">WhatsApp: +7 778 867 35 04 ↗️</a></div>
-  <header><nav class="nav"><a class="brand" href="#home"><img src="logo.png" class="logo-img" alt="TAU"><span class="logo">TAU</span><span>TAU STORE<small>ТУРАН-АСТАНА</small></span></a><div class="navlinks"><a href="#shop">Каталог</a><a href="#delivery">Доставка и оплата</a><a href="#reviews">Отзывы</a><a href="#returns">Возврат</a></div><div class="actions"><select class="lang" aria-label="Язык" onchange="changeLang(this.value)"><option value="ru">RU</option><option value="kk">ҚАЗ</option><option value="en">EN</option></select><button class="iconbtn" aria-label="Избранное">♡<b class="count" id="favCount">0</b></button><button class="iconbtn" aria-label="Корзина" onclick="openCart()">🛒<b class="count" id="cartCount">0</b></button></div></nav></header>
+  <header><nav class="nav"><a class="brand" href="#home"><img src="logo.png" class="logo-img" alt="TAU"><span class="logo">TAU</span><span>TAU STORE<small>ТУРАН-АСТАНА</small></span></a><div class="navlinks"><a href="#shop">Каталог</a><a href="#reviews">Отзывы</a></div><div class="actions"><select class="lang" aria-label="Язык" onchange="changeLang(this.value)"><option value="ru">RU</option><option value="kk">ҚАЗ</option><option value="en">EN</option></select><button class="iconbtn" aria-label="Избранное">♡<b class="count" id="favCount">0</b></button><button class="iconbtn" aria-label="Корзина" onclick="openCart()">🛒<b class="count" id="cartCount">0</b></button></div></nav></header>
 
-  <!-- БАННЕР СВЕРХУ - КОРОТКИЙ -->
   <section class="banner" id="banner">
     <div class="banner-inner">
       <img src="logo.png" class="banner-logo" alt="TAU">
@@ -32,13 +32,51 @@
       <article class="card" data-cat="accessories"><div class="product-img white"><img src="logo.png" class="card-logo" alt=""><button class="heart" onclick="toggleFav(this)">♡</button></div><div class="card-body"><h3>Кепка TAU Classic</h3><div class="meta">Белый · One size</div><div class="price">6 990 ₸</div><button class="add" onclick="addCart('Кепка TAU Classic')">В корзинку</button></div></article>
       <article class="card" data-cat="gifts"><div class="product-img burgundy"><img src="logo.png" class="card-logo" alt=""><button class="heart" onclick="toggleFav(this)">♡</button></div><div class="card-body"><h3>Набор первокурсника</h3><div class="meta">Подарочная упаковка</div><div class="price">14 990 ₸</div><button class="add" onclick="addCart('Набор первокурсника')">В корзинку</button></div></article>
     </div></section>
-    <!-- Блок с фотки УДАЛЕН: Доставка / Оплата / Возврат / Размер -->
-    <section id="reviews"><div class="section-head"><div><div class="eyebrow">Нам доверяют</div><h2>Отзывы студентов</h2></div><button class="btn" onclick="showToast('Форма отзыва скоро будет доступна')">Оставить отзыв +</button></div><div class="info-grid"><div class="info-card"><h3>«Качество — огонь!»</h3><div class="stars">★★★★★</div><div class="review"><div class="avatar">А</div><div><b>Аружан, 2 курс</b><p>Худи очень тёплое, размер подошёл идеально. Уже весь поток спрашивает, где взяла!</p></div></div><div class="review"><div class="avatar">Д</div><div><b>Данияр, выпускник</b><p>Стильный дизайн, быстрая доставка. TAU теперь со мной везде.</p></div></div></div><div class="info-card"><h3>Есть вопросы?</h3><p>Поддержка TAU Store на связи каждый день. Напиши нам — ответим по размерам, оплате, доставке и наличию.</p><a class="btn" style="margin-top:20px" href="https://wa.me/77788673504" target="_blank">Открыть WhatsApp ↗️</a></div></div></section>
-  </main>
-  <footer><div class="footer-inner"><div><a class="brand" href="#home"><img src="logo.png" class="logo-img" alt="TAU"><span class="logo">TAU</span><span>TAU STORE<small>ТУРАН-АСТАНА</small></span></a><p>Сделано студентами для студентов.</p><img src="logo.png" class="footer-logo" alt=""></div><div class="footer-links"><a href="#delivery">Доставка и оплата</a><a href="#returns">Возврат</a><a href="#reviews">Отзывы</a><a href="https://wa.me/77788673504">Поддержка</a></div></div><div class="copyright">©️ 2025 TAU Store · Университет Туран-Астана</div></footer>
-  <div class="chat" id="chat"><img src="logo.png" class="chat-logo" alt=""><h4>Привет! Я TAU-помощник 🤖</h4><p>Подскажу с размером, доставкой и заказом. Нажми кнопку — откроется WhatsApp.</p><a href="https://wa.me/77788673504?text=Здравствуйте!%20Мне%20нужна%20помощь%20в%20TAU%20Store" target="_blank">Начать чат</a></div><button class="bot" onclick="document.getElementById('chat').classList.toggle('open')" aria-label="Открыть помощника"><img src="logo.png" alt=""></button><div class="toast" id="toast"></div>
 
-  <!-- РАБОЧАЯ КОРЗИНА -->
+    <!-- ОТЗЫВЫ - ТЕПЕРЬ РАБОТАЮТ -->
+    <section id="reviews">
+      <div class="section-head"><div><div class="eyebrow">Нам доверяют</div><h2>Отзывы студентов <span id="reviewCount" style="font-size:16px;color:#8e1835"></span></h2></div><button class="btn" onclick="openReview()">Оставить отзыв +</button></div>
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>«Качество — огонь!»</h3>
+          <div class="stars" id="avgStars">★★★★★ <span style="color:#666;font-size:13px" id="avgText">5.0 · 2 отзыва</span></div>
+          <div id="reviewsList">
+            <div class="review"><div class="avatar">А</div><div><b>Аружан, 2 курс</b><p>Худи очень тёплое, размер подошёл идеально. Уже весь поток спрашивает, где взяла!</p></div></div>
+            <div class="review"><div class="avatar">Д</div><div><b>Данияр, выпускник</b><p>Стильный дизайн, быстрая доставка. TAU теперь со мной везде.</p></div></div>
+          </div>
+        </div>
+        <div class="info-card"><h3>Есть вопросы?</h3><p>Поддержка TAU Store на связи каждый день. Напиши нам — ответим по размерам, оплате, доставке и наличию.</p><a class="btn" style="margin-top:20px" href="https://wa.me/77788673504" target="_blank">Открыть WhatsApp ↗️</a><p style="margin-top:14px;font-size:13px;color:#888">Оставила отзыв? Он сразу появится слева и сохранится.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ФОРМА ОТЗЫВА -->
+  <div class="review-modal" id="reviewModal" onclick="if(event.target===this)closeReview()">
+    <div class="review-box">
+      <h3>✍️ Оставить отзыв</h3>
+      <input id="revName" placeholder="Твое имя, например Аружан">
+      <input id="revCourse" placeholder="Курс / факультет, например 2 курс">
+      <div class="stars-input" id="starsInput"><span onclick="setStars(1)">★</span><span onclick="setStars(2)">★</span><span onclick="setStars(3)">★</span><span onclick="setStars(4)">★</span><span onclick="setStars(5)">★</span></div>
+      <select id="revProduct"><option>Худи «TAU Spirit»</option><option>Футболка «Campus»</option><option>Кепка TAU Classic</option><option>Набор первокурсника</option><option>В целом магазин</option></select>
+      <textarea id="revText" placeholder="Расскажи, что понравилось? Качество, размер, доставка..."></textarea>
+      <div class="review-actions"><button class="btn btn-gray" onclick="closeReview()">Отмена</button><button class="btn" onclick="submitReview()">Опубликовать →</button></div>
+    </div>
+  </div>
+
+  <footer><div class="footer-inner"><div><a class="brand" href="#home"><img src="logo.png" class="logo-img" alt="TAU"><span class="logo">TAU</span><span>TAU STORE<small>ТУРАН-АСТАНА</small></span></a><p>Сделано студентами для студентов.</p><img src="logo.png" class="footer-logo" alt=""></div><div class="footer-links"><a href="#reviews">Отзывы</a><a href="https://wa.me/77788673504">Поддержка</a></div></div><div class="footer-official"><div class="footer-official-grid"><div><h4>Университет Туран-Астана</h4><p>Астана, ул. Ыклас Дукенулы, 29</p><p>info@tau-edu.kz</p><p>admissions@tau-edu.kz</p><a class="footer-site" href="https://tau-edu.kz/" target="_blank">tau-edu.kz</a></div><div><h4>Приёмная комиссия</h4><p>+7 (702) 720-73-97</p><p>+7 (700) 139-51-10</p><p>8 (7172) 644-310 (1022)</p></div><div><h4>Телефон доверия</h4><p>8 (7172) 644-310 (4)</p><p>+7 (702) 314-65-85</p><p>TAU Store: +7 778 867 35 04</p></div><div><h4>Университет</h4><a href="https://tau-edu.kz/" target="_blank">Международные партнёры</a><a href="https://tau-edu.kz/" target="_blank">Контакты</a><a href="https://tau-edu.kz/" target="_blank">Аналитика</a></div></div></div><div class="copyright">© 2026 Университет Туран-Астана · TAU Store</div></footer>
+
+  <!-- ИИ-ПОМОЩНИК -->
+  <div class="chat" id="chat">
+    <div class="chat-top"><img src="logo.png" alt=""><div><b>TAU-помощник 🤖</b><span>● онлайн · отвечает сразу</span></div><button onclick="document.getElementById('chat').classList.remove('open')">✕</button></div>
+    <div class="chat-msgs" id="chatMsgs"><div class="msg bot-msg">Привет! Я TAU-помощник 👋<br>Подскажу по размеру, доставке, цене и заказу. Спроси меня!</div></div>
+    <div class="chat-quick"><button onclick="askQuick('Какой размер выбрать?')">📏 Размер</button><button onclick="askQuick('Сколько стоит доставка?')">🚚 Доставка</button><button onclick="askQuick('Как заказать?')">🛒 Заказать</button><button onclick="askQuick('Что есть в наличии?')">👕 Наличие</button></div>
+    <div class="chat-input"><input id="chatInput" placeholder="Напиши вопрос..." onkeydown="if(event.key==='Enter')sendChat()"><button onclick="sendChat()">➤</button></div>
+    <a class="chat-wa" href="https://wa.me/77788673504" target="_blank">Не помогло? Написать человеку в WhatsApp ↗️</a>
+  </div>
+  <button class="bot" onclick="document.getElementById('chat').classList.toggle('open')" aria-label="Открыть помощника"><img src="logo.png" alt=""></button>
+  <div class="toast" id="toast"></div>
+
+  <!-- КОРЗИНА -->
   <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
   <div class="cart-drawer" id="cartDrawer">
     <div class="cart-head"><h3>🛒 Твоя корзина</h3><button class="cart-close" onclick="closeCart()">✕</button></div>
@@ -52,7 +90,9 @@
 
   <script>
     let cart = [];
+    try{ cart = JSON.parse(localStorage.getItem('tau_cart')||'[]'); }catch(e){ cart=[]; }
     let favs = 0, toastTimer;
+    function saveCart(){ localStorage.setItem('tau_cart', JSON.stringify(cart)); }
     function parsePrice(t){ return parseInt(String(t).replace(/[^0-9]/g,'')) || 0; }
     function addCart(name){
       let card = event.target.closest('.card');
@@ -60,7 +100,7 @@
       let found = cart.find(i => i.name === name);
       if(found) found.qty++;
       else cart.push({name, price, qty:1});
-      updateCartUI();
+      saveCart(); updateCartUI();
       showToast(name + ' добавлен в корзину');
       openCart();
     }
@@ -81,9 +121,9 @@
       }).join('');
       document.getElementById('cartTotal').textContent = total.toLocaleString('ru-RU') + ' ₸';
     }
-    function changeQty(idx,d){ cart[idx].qty += d; if(cart[idx].qty <= 0) cart.splice(idx,1); updateCartUI(); }
-    function removeItem(idx){ cart.splice(idx,1); updateCartUI(); }
-    function clearCart(){ cart=[]; updateCartUI(); showToast('Корзинка очищена'); }
+    function changeQty(idx,d){ cart[idx].qty += d; if(cart[idx].qty <= 0) cart.splice(idx,1); saveCart(); updateCartUI(); }
+    function removeItem(idx){ cart.splice(idx,1); saveCart(); updateCartUI(); }
+    function clearCart(){ cart=[]; saveCart(); updateCartUI(); showToast('Корзинка очищена'); }
     function openCart(){ document.getElementById('cartDrawer').classList.add('open'); document.getElementById('cartOverlay').classList.add('show'); }
     function closeCart(){ document.getElementById('cartDrawer').classList.remove('open'); document.getElementById('cartOverlay').classList.remove('show'); }
     function checkoutWhatsApp(){
@@ -97,8 +137,103 @@
     }
     function toggleFav(el){el.classList.toggle('on');favs+=el.classList.contains('on')?1:-1;el.textContent=el.classList.contains('on')?'♥️':'♡';document.getElementById('favCount').textContent=favs;showToast(el.classList.contains('on')?'Добавлено в избранное':'Удалено из избранного')}
     function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2400)}
-    function changeLang(lang){document.documentElement.lang=lang;const names={ru:'Русский',kk:'Қазақша',en:'English'};showToast('Язык: '+names[lang])}
+    // ЯЗЫКИ
+    const T = {
+    ru:{catalog:'Каталог', reviews:'Отзывы', heroTitle:'Носи свой TAU. Создавай будущее.', heroSub:'Одежда и аксессуары с характером университета Туран-Астана. Бордовый дух, современный стиль и качество на каждый день.', look:'Смотреть коллекцию ↓', write:'Написать нам', popular:'Популярное сейчас', popularSub:'Лаконичный дизайн, университетская энергия и вещи, которые хочется носить каждый день.', all:'Все товары', clothes:'Одежда', acc:'Аксессуары', gifts:'Подарки', revTitle:'Отзывы студентов', add:'В корзинку'},
+    kk:{catalog:'Каталог', reviews:'Пікірлер', heroTitle:'TAU ки. Болашақты жаса.', heroSub:'Тұран-Астана университетінің мінезі бар киімдері мен аксессуарлары. Бордо рухы, заманауи стиль және күнделікті сапа.', look:'Коллекцияны қарау ↓', write:'Бізге жазу', popular:'Қазір танымал', popularSub:'Қарапайым дизайн, университеттік энергия және күнделікті кигің келетін заттар.', all:'Барлық тауар', clothes:'Киім', acc:'Аксессуарлар', gifts:'Сыйлықтар', revTitle:'Студенттер пікірі', add:'Себетке салу'},
+    en:{catalog:'Catalog', reviews:'Reviews', heroTitle:'Wear your TAU. Create the future.', heroSub:'Clothes and accessories with the character of Turan-Astana University. Burgundy spirit, modern style and everyday quality.', look:'View collection ↓', write:'Write us', popular:'Popular now', popularSub:'Clean design, university energy and things you want to wear every day.', all:'All products', clothes:'Clothes', acc:'Accessories', gifts:'Gifts', revTitle:'Student reviews', add:'Add to cart'}
+    };
+    function changeLang(lang){
+      document.documentElement.lang=lang;
+      const d=T[lang]||T.ru;
+      document.querySelectorAll('.navlinks a')[0].textContent=d.catalog;
+      document.querySelectorAll('.navlinks a')[1].textContent=d.reviews;
+      document.querySelector('.hero h1').innerHTML=d.heroTitle;
+      document.querySelector('.hero p').textContent=d.heroSub;
+      document.querySelector('.hero .btn').textContent=d.look;
+      document.querySelector('.hero .btn.alt').textContent=d.write;
+      document.querySelector('#shop h2').textContent=d.popular;
+      document.querySelector('#shop .section-head p').textContent=d.popularSub;
+      document.querySelectorAll('.filter')[0].textContent=d.all;
+      document.querySelectorAll('.filter')[1].textContent=d.clothes;
+      document.querySelectorAll('.filter')[2].textContent=d.acc;
+      document.querySelectorAll('.filter')[3].textContent=d.gifts;
+      document.querySelectorAll('.add').forEach(b=>b.textContent=d.add);
+      const names={ru:'Язык: Русский',kk:'Тіл: Қазақша',en:'Language: English'};
+      showToast(names[lang]);
+    }
     function filterCards(cat,btn){document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.card').forEach(c=>c.style.display=cat==='all'||c.dataset.cat===cat?'block':'none')}
+    // ОТЗЫВЫ - РАБОТАЮТ
+    let curStars = 5;
+    let myReviews = [];
+    try{ myReviews = JSON.parse(localStorage.getItem('tau_reviews')||'[]'); }catch(e){ myReviews=[]; }
+    function openReview(){ document.getElementById('reviewModal').classList.add('show'); setStars(5); }
+    function closeReview(){ document.getElementById('reviewModal').classList.remove('show'); }
+    function setStars(n){ curStars=n; document.querySelectorAll('#starsInput span').forEach((s,i)=>{ s.classList.toggle('on', i<n); }); }
+    function esc(s){ return String(s).replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+    function renderReviews(){
+      let list = document.getElementById('reviewsList');
+      let html = '';
+      // сначала новые отзывы пользователя
+      myReviews.forEach((r,i)=>{
+        html += `<div class="review"><div class="avatar">${esc(r.name[0]||'?')}</div><div><b>${esc(r.name)}${r.course? ', '+esc(r.course):''}</b> <span class="review-date">${esc(r.date)}</span><button class="review-del" onclick="deleteReview(${i})">✕</button><div style="color:#f5b301;font-size:13px">${'★'.repeat(r.stars)}${'☆'.repeat(5-r.stars)} · ${esc(r.product)}</div><p>${esc(r.text)}</p></div></div>`;
+      });
+      html += `<div class="review"><div class="avatar">А</div><div><b>Аружан, 2 курс</b><p>Худи очень тёплое, размер подошёл идеально. Уже весь поток спрашивает, где взяла!</p></div></div><div class="review"><div class="avatar">Д</div><div><b>Данияр, выпускник</b><p>Стильный дизайн, быстрая доставка. TAU теперь со мной везде.</p></div></div>`;
+      list.innerHTML = html;
+      // средний рейтинг
+      let allStars = [5,5].concat(myReviews.map(r=>r.stars));
+      let avg = (allStars.reduce((a,b)=>a+b,0)/allStars.length).toFixed(1);
+      document.getElementById('avgText').textContent = avg + ' · ' + allStars.length + ' отзыва';
+      document.getElementById('reviewCount').textContent = '(' + allStars.length + ')';
+    }
+    function submitReview(){
+      let name = document.getElementById('revName').value.trim();
+      let course = document.getElementById('revCourse').value.trim();
+      let text = document.getElementById('revText').value.trim();
+      let product = document.getElementById('revProduct').value;
+      if(!name){ showToast('Напиши свое имя 🙏'); return; }
+      if(!text){ showToast('Напиши пару слов про товар 🙏'); return; }
+      let date = new Date().toLocaleDateString('ru-RU');
+      myReviews.unshift({name, course, text, product, stars: curStars, date});
+      localStorage.setItem('tau_reviews', JSON.stringify(myReviews));
+      renderReviews();
+      closeReview();
+      document.getElementById('revName').value=''; document.getElementById('revText').value=''; document.getElementById('revCourse').value='';
+      showToast('Спасибо! Твой отзыв опубликован ❤️');
+      document.getElementById('reviews').scrollIntoView({behavior:'smooth'});
+    }
+    function deleteReview(i){ if(confirm('Удалить свой отзыв?')){ myReviews.splice(i,1); localStorage.setItem('tau_reviews', JSON.stringify(myReviews)); renderReviews(); showToast('Отзыв удален'); } }
+    renderReviews(); updateCartUI();
+    // ИИ-ПОМОЩНИК
+    function sendChat(){
+      let inp = document.getElementById('chatInput');
+      let text = inp.value.trim();
+      if(!text) return;
+      addMsg(text, 'user');
+      inp.value = '';
+      setTimeout(()=>{ addMsg(getAIAnswer(text), 'bot'); }, 500);
+    }
+    function askQuick(q){ addMsg(q, 'user'); setTimeout(()=>{ addMsg(getAIAnswer(q), 'bot'); }, 500); }
+    function addMsg(text, who){
+      let box = document.getElementById('chatMsgs');
+      let div = document.createElement('div');
+      div.className = 'msg ' + (who==='user' ? 'user-msg' : 'bot-msg');
+      div.innerHTML = text;
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+    }
+    function getAIAnswer(q){
+      q = q.toLowerCase();
+      if(q.includes('размер') || q.includes('xs') || q.includes('xl')) return '📏 <b>Размеры:</b><br>XS - 42-44, S - 44-46, M - 46-48, L - 48-50, XL - 50-52, XXL - 52-54.';
+      if(q.includes('достав')) return '🚚 <b>Доставка:</b><br>По Астане - 1 день, 1 500 ₸<br>По Казахстану - 2-4 дня, 2 500 ₸<br>От 30 000 ₸ - по Астане бесплатно!';
+      if(q.includes('оплат') || q.includes('каспи')) return '💳 <b>Оплата:</b><br>Kaspi, картой, переводом. При получении в Астане или предоплата для других городов.';
+      if(q.includes('заказ') || q.includes('купить') || q.includes('корзин')) return '🛒 <b>Как заказать:</b><br>1. Нажми "В корзинку"<br>2. Открой корзинку 🛒<br>3. Нажми "Заказать в WhatsApp"!';
+      if(q.includes('возврат') || q.includes('обмен')) return '↩️ <b>Возврат:</b><br>14 дней. Если не подошел размер - поменяем бесплатно в Астане.';
+      if(q.includes('отзыв')) return 'Отзыв можно оставить в блоке "Отзывы студентов" - нажми "Оставить отзыв +" ❤️';
+      if(q.includes('привет') || q.includes('салем') || q.includes('hello')) return 'Привет! 👋 Рада помочь! Спроси про размер, доставку или заказ 😊';
+      if(q.includes('спасибо') || q.includes('рахмет')) return 'Пожалуйста! ❤️ Носи свой TAU с гордостью!';
+      return 'Поняла тебя! 🤔<br>Я могу подсказать про <b>размер, доставку, оплату, цены и заказ</b>.<br>Попробуй кнопки сверху ⬆️';
+    }
   </script>
 </body>
 </html>
