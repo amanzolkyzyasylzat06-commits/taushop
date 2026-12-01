@@ -11,11 +11,10 @@
 </head>
 <body>
   <div class="topbar"><span>Официальный магазин Туран-Астана · Доставка по Казахстану</span><a href="https://wa.me/77788673504" target="_blank" rel="noopener">WhatsApp: +7 778 867 35 04 ↗️</a></div>
-  <header><nav class="nav"><a class="brand" href="#home"><img src="logo.png" class="logo-img" alt="TAU"><span class="logo">TAU</span><span>TAU STORE<small>ТУРАН-АСТАНА</small></span></a><div class="navlinks"><a href="#shop">Каталог</a><a href="#reviews">Отзывы</a></div><div class="actions"><select class="lang" aria-label="Язык" onchange="changeLang(this.value)"><option value="ru">RU</option><option value="kk">ҚАЗ</option><option value="en">EN</option></select><button class="iconbtn" aria-label="Избранное">♡<b class="count" id="favCount">0</b></button><button class="iconbtn" aria-label="Корзина" onclick="openCart()">🛒<b class="count" id="cartCount">0</b></button></div></nav></header>
+  <header><nav class="nav"><a class="brand" href="#home"><span class="logo">TAU</span><span>TAU STORE<small>ТУРАН-АСТАНА</small></span></a><div class="navlinks"><a href="#shop">Каталог</a><a href="#reviews">Отзывы</a></div><div class="actions"><select class="lang" aria-label="Язык" onchange="changeLang(this.value)"><option value="ru">RU</option><option value="kk">ҚАЗ</option><option value="en">EN</option></select><button class="iconbtn" aria-label="Избранное">♡<b class="count" id="favCount">0</b></button><button class="iconbtn" aria-label="Корзина" onclick="openCart()">🛒<b class="count" id="cartCount">0</b></button></div></nav></header>
 
   <section class="banner" id="banner">
     <div class="banner-inner">
-      <img src="logo.png" class="banner-logo" alt="TAU">
       <div class="banner-text">
         <h2>TAU STORE</h2>
         <p>Туран-Астана · Носи свой TAU</p>
@@ -25,7 +24,7 @@
   </section>
 
   <main id="home">
-    <section class="hero"><div><div class="eyebrow">Коллекция 2025 / 2026</div><h1>Носи свой <span>TAU.</span><br>Создавай будущее.</h1><p>Одежда и аксессуары с характером университета Туран-Астана. Бордовый дух, современный стиль и качество на каждый день.</p><a class="btn" href="#shop">Смотреть коллекцию ↓</a><a class="btn alt" href="https://wa.me/77788673504" target="_blank">Написать нам</a></div><div class="hero-art"><div class="tag">NEW<br><small>TAU DROP</small></div><div class="model"></div><img src="logo.png" class="hero-logo" alt="TAU"></div></section>
+    <section class="hero"><div><div class="eyebrow">Коллекция 2025 / 2026</div><h1>Носи свой <span>TAU.</span><br>Создавай будущее.</h1><p>Одежда и аксессуары с характером университета Туран-Астана. Бордовый дух, современный стиль и качество на каждый день.</p><a class="btn" href="#shop">Смотреть коллекцию ↓</a><a class="btn alt" href="https://wa.me/77788673504" target="_blank">Написать нам</a></div><div class="hero-art"><div class="tag">NEW<br><small>TAU DROP</small></div><div class="model"></div></div></section>
     <section id="shop"><div class="section-head"><div><div class="eyebrow">Выбирай своё</div><h2>Популярное сейчас</h2></div><p>Лаконичный дизайн, университетская энергия и вещи, которые хочется носить каждый день.</p></div><div class="filters"><button class="filter active" onclick="filterCards('all',this)">Все товары</button><button class="filter" onclick="filterCards('clothes',this)">Одежда</button><button class="filter" onclick="filterCards('accessories',this)">Аксессуары</button><button class="filter" onclick="filterCards('gifts',this)">Подарки</button></div><div class="products">
       <article class="card" data-cat="clothes"><div class="product-img burgundy"><img src="logo.png" class="card-logo" alt=""><button class="heart" onclick="toggleFav(this)">♡</button></div><div class="card-body"><h3>Худи «TAU Spirit»</h3><div class="meta">Бордовый · XS–XXL</div><div class="price">19 990 ₸</div><button class="add" onclick="addCart('Худи «TAU Spirit»')">В корзинку</button></div></article>
       <article class="card" data-cat="clothes"><div class="product-img black"><img src="logo.png" class="card-logo" alt=""><button class="heart" onclick="toggleFav(this)">♡</button></div><div class="card-body"><h3>Футболка «Campus»</h3><div class="meta">Чёрный · XS–XXL</div><div class="price">9 990 ₸</div><button class="add" onclick="addCart('Футболка «Campus»')">В корзинку</button></div></article>
@@ -33,7 +32,6 @@
       <article class="card" data-cat="gifts"><div class="product-img burgundy"><img src="logo.png" class="card-logo" alt=""><button class="heart" onclick="toggleFav(this)">♡</button></div><div class="card-body"><h3>Набор первокурсника</h3><div class="meta">Подарочная упаковка</div><div class="price">14 990 ₸</div><button class="add" onclick="addCart('Набор первокурсника')">В корзинку</button></div></article>
     </div></section>
 
-    <!-- ОТЗЫВЫ - ТЕПЕРЬ РАБОТАЮТ -->
     <section id="reviews">
       <div class="section-head"><div><div class="eyebrow">Нам доверяют</div><h2>Отзывы студентов <span id="reviewCount" style="font-size:16px;color:#8e1835"></span></h2></div><button class="btn" onclick="openReview()">Оставить отзыв +</button></div>
       <div class="info-grid">
@@ -50,7 +48,6 @@
     </section>
   </main>
 
-  <!-- ФОРМА ОТЗЫВА -->
   <div class="review-modal" id="reviewModal" onclick="if(event.target===this)closeReview()">
     <div class="review-box">
       <h3>✍️ Оставить отзыв</h3>
@@ -63,20 +60,19 @@
     </div>
   </div>
 
-  <footer><div class="footer-inner"><div><a class="brand" href="#home"><img src="logo.png" class="logo-img" alt="TAU"><span class="logo">TAU</span><span>TAU STORE<small>ТУРАН-АСТАНА</small></span></a><p>Сделано студентами для студентов.</p><img src="logo.png" class="footer-logo" alt=""></div><div class="footer-links"><a href="#reviews">Отзывы</a><a href="https://wa.me/77788673504">Поддержка</a></div></div><div class="footer-official"><div class="footer-official-grid"><div><h4>Университет Туран-Астана</h4><p>Астана, ул. Ыклас Дукенулы, 29</p><p>info@tau-edu.kz</p><p>admissions@tau-edu.kz</p><a class="footer-site" href="https://tau-edu.kz/" target="_blank">tau-edu.kz</a></div><div><h4>Приёмная комиссия</h4><p>+7 (702) 720-73-97</p><p>+7 (700) 139-51-10</p><p>8 (7172) 644-310 (1022)</p></div><div><h4>Телефон доверия</h4><p>8 (7172) 644-310 (4)</p><p>+7 (702) 314-65-85</p><p>TAU Store: +7 778 867 35 04</p></div><div><h4>Университет</h4><a href="https://tau-edu.kz/" target="_blank">Международные партнёры</a><a href="https://tau-edu.kz/" target="_blank">Контакты</a><a href="https://tau-edu.kz/" target="_blank">Аналитика</a></div></div></div><div class="copyright">© 2026 Университет Туран-Астана · TAU Store</div></footer>
+  <footer><div class="footer-inner"><div><a class="brand" href="#home"><span class="logo">TAU</span><span>TAU STORE<small>ТУРАН-АСТАНА</small></span></a><p>Сделано студентами для студентов.</p></div><div class="footer-links"><a href="#reviews">Отзывы</a><a href="https://wa.me/77788673504">Поддержка</a></div></div><div class="footer-official"><div class="footer-official-grid"><div><h4>Университет Туран-Астана</h4><p>Астана, ул. Ыклас Дукенулы, 29</p><p>info@tau-edu.kz</p><p>admissions@tau-edu.kz</p><a class="footer-site" href="https://tau-edu.kz/" target="_blank">tau-edu.kz</a></div><div><h4>Приёмная комиссия</h4><p>+7 (702) 720-73-97</p><p>+7 (700) 139-51-10</p><p>8 (7172) 644-310 (1022)</p></div><div><h4>Телефон доверия</h4><p>8 (7172) 644-310 (4)</p><p>+7 (702) 314-65-85</p><p>TAU Store: +7 778 867 35 04</p></div><div><h4>Университет</h4><a href="https://tau-edu.kz/" target="_blank">Международные партнёры</a><a href="https://tau-edu.kz/" target="_blank">Контакты</a><a href="https://tau-edu.kz/" target="_blank">Аналитика</a></div></div></div><div class="copyright">© 2026 Университет Туран-Астана · TAU Store</div></footer>
 
-  <!-- ИИ-ПОМОЩНИК -->
+  <!-- ИИ-ПОМОЩНИК - БЕЗ ЛОГОТИПА, УМНЫЙ -->
   <div class="chat" id="chat">
-    <div class="chat-top"><img src="logo.png" alt=""><div><b>TAU-помощник 🤖</b><span>● онлайн · отвечает сразу</span></div><button onclick="document.getElementById('chat').classList.remove('open')">✕</button></div>
+    <div class="chat-top"><div><b>TAU-помощник 🤖</b><span>● онлайн · отвечает сразу</span></div><button onclick="document.getElementById('chat').classList.remove('open')">✕</button></div>
     <div class="chat-msgs" id="chatMsgs"><div class="msg bot-msg">Привет! Я TAU-помощник 👋<br>Подскажу по размеру, доставке, цене и заказу. Спроси меня!</div></div>
     <div class="chat-quick"><button onclick="askQuick('Какой размер выбрать?')">📏 Размер</button><button onclick="askQuick('Сколько стоит доставка?')">🚚 Доставка</button><button onclick="askQuick('Как заказать?')">🛒 Заказать</button><button onclick="askQuick('Что есть в наличии?')">👕 Наличие</button></div>
     <div class="chat-input"><input id="chatInput" placeholder="Напиши вопрос..." onkeydown="if(event.key==='Enter')sendChat()"><button onclick="sendChat()">➤</button></div>
     <a class="chat-wa" href="https://wa.me/77788673504" target="_blank">Не помогло? Написать человеку в WhatsApp ↗️</a>
   </div>
-  <button class="bot" onclick="document.getElementById('chat').classList.toggle('open')" aria-label="Открыть помощника"><img src="logo.png" alt=""></button>
+   <button class="bot" onclick="document.getElementById('chat').classList.toggle('open')" aria-label="Открыть помощника">💬</button>               
   <div class="toast" id="toast"></div>
 
-  <!-- КОРЗИНА -->
   <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
   <div class="cart-drawer" id="cartDrawer">
     <div class="cart-head"><h3>🛒 Твоя корзина</h3><button class="cart-close" onclick="closeCart()">✕</button></div>
@@ -137,7 +133,6 @@
     }
     function toggleFav(el){el.classList.toggle('on');favs+=el.classList.contains('on')?1:-1;el.textContent=el.classList.contains('on')?'♥️':'♡';document.getElementById('favCount').textContent=favs;showToast(el.classList.contains('on')?'Добавлено в избранное':'Удалено из избранного')}
     function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2400)}
-    // ЯЗЫКИ
     const T = {
     ru:{catalog:'Каталог', reviews:'Отзывы', heroTitle:'Носи свой TAU. Создавай будущее.', heroSub:'Одежда и аксессуары с характером университета Туран-Астана. Бордовый дух, современный стиль и качество на каждый день.', look:'Смотреть коллекцию ↓', write:'Написать нам', popular:'Популярное сейчас', popularSub:'Лаконичный дизайн, университетская энергия и вещи, которые хочется носить каждый день.', all:'Все товары', clothes:'Одежда', acc:'Аксессуары', gifts:'Подарки', revTitle:'Отзывы студентов', add:'В корзинку'},
     kk:{catalog:'Каталог', reviews:'Пікірлер', heroTitle:'TAU ки. Болашақты жаса.', heroSub:'Тұран-Астана университетінің мінезі бар киімдері мен аксессуарлары. Бордо рухы, заманауи стиль және күнделікті сапа.', look:'Коллекцияны қарау ↓', write:'Бізге жазу', popular:'Қазір танымал', popularSub:'Қарапайым дизайн, университеттік энергия және күнделікті кигің келетін заттар.', all:'Барлық тауар', clothes:'Киім', acc:'Аксессуарлар', gifts:'Сыйлықтар', revTitle:'Студенттер пікірі', add:'Себетке салу'},
@@ -163,7 +158,6 @@
       showToast(names[lang]);
     }
     function filterCards(cat,btn){document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.card').forEach(c=>c.style.display=cat==='all'||c.dataset.cat===cat?'block':'none')}
-    // ОТЗЫВЫ - РАБОТАЮТ
     let curStars = 5;
     let myReviews = [];
     try{ myReviews = JSON.parse(localStorage.getItem('tau_reviews')||'[]'); }catch(e){ myReviews=[]; }
@@ -174,13 +168,11 @@
     function renderReviews(){
       let list = document.getElementById('reviewsList');
       let html = '';
-      // сначала новые отзывы пользователя
       myReviews.forEach((r,i)=>{
         html += `<div class="review"><div class="avatar">${esc(r.name[0]||'?')}</div><div><b>${esc(r.name)}${r.course? ', '+esc(r.course):''}</b> <span class="review-date">${esc(r.date)}</span><button class="review-del" onclick="deleteReview(${i})">✕</button><div style="color:#f5b301;font-size:13px">${'★'.repeat(r.stars)}${'☆'.repeat(5-r.stars)} · ${esc(r.product)}</div><p>${esc(r.text)}</p></div></div>`;
       });
       html += `<div class="review"><div class="avatar">А</div><div><b>Аружан, 2 курс</b><p>Худи очень тёплое, размер подошёл идеально. Уже весь поток спрашивает, где взяла!</p></div></div><div class="review"><div class="avatar">Д</div><div><b>Данияр, выпускник</b><p>Стильный дизайн, быстрая доставка. TAU теперь со мной везде.</p></div></div>`;
       list.innerHTML = html;
-      // средний рейтинг
       let allStars = [5,5].concat(myReviews.map(r=>r.stars));
       let avg = (allStars.reduce((a,b)=>a+b,0)/allStars.length).toFixed(1);
       document.getElementById('avgText').textContent = avg + ' · ' + allStars.length + ' отзыва';
@@ -204,16 +196,16 @@
     }
     function deleteReview(i){ if(confirm('Удалить свой отзыв?')){ myReviews.splice(i,1); localStorage.setItem('tau_reviews', JSON.stringify(myReviews)); renderReviews(); showToast('Отзыв удален'); } }
     renderReviews(); updateCartUI();
-    // ИИ-ПОМОЩНИК
+    // ИИ-ПОМОЩНИК - УМНЫЙ
     function sendChat(){
       let inp = document.getElementById('chatInput');
       let text = inp.value.trim();
       if(!text) return;
       addMsg(text, 'user');
       inp.value = '';
-      setTimeout(()=>{ addMsg(getAIAnswer(text), 'bot'); }, 500);
+      setTimeout(()=>{ addMsg(getAIAnswer(text), 'bot'); }, 400);
     }
-    function askQuick(q){ addMsg(q, 'user'); setTimeout(()=>{ addMsg(getAIAnswer(q), 'bot'); }, 500); }
+    function askQuick(q){ addMsg(q, 'user'); setTimeout(()=>{ addMsg(getAIAnswer(q), 'bot'); }, 400); }
     function addMsg(text, who){
       let box = document.getElementById('chatMsgs');
       let div = document.createElement('div');
@@ -222,17 +214,46 @@
       box.appendChild(div);
       box.scrollTop = box.scrollHeight;
     }
-    function getAIAnswer(q){
-      q = q.toLowerCase();
-      if(q.includes('размер') || q.includes('xs') || q.includes('xl')) return '📏 <b>Размеры:</b><br>XS - 42-44, S - 44-46, M - 46-48, L - 48-50, XL - 50-52, XXL - 52-54.';
-      if(q.includes('достав')) return '🚚 <b>Доставка:</b><br>По Астане - 1 день, 1 500 ₸<br>По Казахстану - 2-4 дня, 2 500 ₸<br>От 30 000 ₸ - по Астане бесплатно!';
-      if(q.includes('оплат') || q.includes('каспи')) return '💳 <b>Оплата:</b><br>Kaspi, картой, переводом. При получении в Астане или предоплата для других городов.';
-      if(q.includes('заказ') || q.includes('купить') || q.includes('корзин')) return '🛒 <b>Как заказать:</b><br>1. Нажми "В корзинку"<br>2. Открой корзинку 🛒<br>3. Нажми "Заказать в WhatsApp"!';
-      if(q.includes('возврат') || q.includes('обмен')) return '↩️ <b>Возврат:</b><br>14 дней. Если не подошел размер - поменяем бесплатно в Астане.';
-      if(q.includes('отзыв')) return 'Отзыв можно оставить в блоке "Отзывы студентов" - нажми "Оставить отзыв +" ❤️';
-      if(q.includes('привет') || q.includes('салем') || q.includes('hello')) return 'Привет! 👋 Рада помочь! Спроси про размер, доставку или заказ 😊';
-      if(q.includes('спасибо') || q.includes('рахмет')) return 'Пожалуйста! ❤️ Носи свой TAU с гордостью!';
-      return 'Поняла тебя! 🤔<br>Я могу подсказать про <b>размер, доставку, оплату, цены и заказ</b>.<br>Попробуй кнопки сверху ⬆️';
+    function getAIAnswer(q0){
+      let q = q0.toLowerCase().replace(/[^a-zа-я0-9әғқңөұүһі\s]/gi,' ');
+      let has = (...w)=> w.some(x=> q.includes(x));
+      // Приветствия
+      if(has('привет','салем','сәлем','hello','hi','здравствуй','добрый день','добрый вечер')) return 'Привет! 👋 Рада тебя видеть в TAU Store!<br><br>Могу подсказать:<br>📏 <b>размер</b> - какой взять<br>💰 <b>цены</b> - сколько стоит худи, футболка, кепка<br>🚚 <b>доставка</b> - когда привезут<br>🛒 <b>как заказать</b><br><br>Просто напиши, что интересует!';
+      if(has('спасибо','рахмет','рахм','благодар')) return 'Пожалуйста! ❤️ Всегда рада помочь!<br>Носи свой TAU с гордостью! Если что - пиши, я тут 😊';
+      if(has('пока','до свидания','сау бол')) return 'Пока-пока! 👋 Заходи еще в TAU Store! Хорошего дня ❤️';
+      // Конкретные товары + цены
+      if(has('худи','hoodie','толстовка','кофта')) {
+        if(has('размер','разм','какой','подойдет','подойдёт','взять','выбрать')) return '🧥 <b>Худи «TAU Spirit» - 19 990 ₸</b><br>Бордовый, тёплый, XS–XXL.<br><br>📏 Размеры:<br>XS - 42-44, S - 44-46, M - 46-48, L - 48-50, XL - 50-52, XXL - 52-54.<br>Если между размерами - бери побольше, худи красиво смотрится оверсайз!';
+        if(has('цен','сто','сколь','почем','почём')) return '🧥 <b>Худи «TAU Spirit» стоит 19 990 ₸</b><br>Бордовый, XS–XXL. Самый популярный товар! 🔥<br>Хочешь добавить в корзину? Нажми «В корзинку» на карточке товара.';
+        return '🧥 <b>Худи «TAU Spirit» - 19 990 ₸</b><br>Бордовый, тёплый, XS–XXL. Очень качественный, студенты его обожают!<br>Спроси про <b>размер</b> или <b>доставку</b> - подскажу!';
+      }
+      if(has('футбол','футболк','майка','t-shirt','tshirt')) {
+        if(has('цен','сто','сколь','почем','почём')) return '👕 <b>Футболка «Campus» - 9 990 ₸</b><br>Чёрная, XS–XXL. Легкая, на каждый день.';
+        return '👕 <b>Футболка «Campus» - 9 990 ₸</b><br>Чёрная, XS–XXL. Классика TAU!<br>Размерная сетка: XS 42-44, S 44-46, M 46-48, L 48-50, XL 50-52, XXL 52-54.';
+      }
+      if(has('кепк','бейсбол','шапка','кепка')) {
+        if(has('цен','сто','сколь','почем','почём')) return '🧢 <b>Кепка TAU Classic - 6 990 ₸</b><br>Белая, One size - подойдёт всем, регулируется сзади.';
+        return '🧢 <b>Кепка TAU Classic - 6 990 ₸</b><br>Белая, One size, регулируется. Стильная, на лето - идеально!';
+      }
+      if(has('набор','первокурс','подарок','подар','бокс')) {
+        if(has('цен','сто','сколь','почем','почём')) return '🎁 <b>Набор первокурсника - 14 990 ₸</b><br>В красивой подарочной упаковке. Лучший подарок для первокурсника!';
+        return '🎁 <b>Набор первокурсника - 14 990 ₸</b><br>Подарочная упаковка, внутри всё для старта в TAU. Бери на подарок - все в восторге!';
+      }
+      // Общие темы
+      if(has('цен','стоим','скольк','прайс','стоит','почем','почём','дешево','дорого')) return '💰 <b>Наши цены:</b><br>🧥 Худи «TAU Spirit» - 19 990 ₸<br>👕 Футболка «Campus» - 9 990 ₸<br>🧢 Кепка TAU Classic - 6 990 ₸<br>🎁 Набор первокурсника - 14 990 ₸<br><br>Напиши какой товар интересует - расскажу подробнее!';
+      if(has('размер','разм','какой взять','подойдет','подойдёт','мерка','таблица','s ','m ','l ','xl','xxl','xs','өльшем','өлшем')) return '📏 <b>Размеры TAU:</b><br>XS - 42-44<br>S - 44-46<br>M - 46-48<br>L - 48-50<br>XL - 50-52<br>XXL - 52-54<br><br>💡 Совет: если ты между двумя размерами - для худи бери побольше, для футболки - свой размер. Не уверена? Напиши свой рост и вес - подскажу точнее, или напиши в WhatsApp!';
+      if(has('достав','жеткіз','доставк','когда придет','когда привез','сколько ждать','астана','алматы','казахстан','қала')) return '🚚 <b>Доставка:</b><br>• По Астане - 1 день, 1 500 ₸<br>• По Казахстану - 2-4 дня, 2 500 ₸<br>• От 30 000 ₸ - по Астане БЕСПЛАТНО!<br><br>В какой город тебе? Напиши - скажу точный срок!';
+      if(has('оплат','каспи','kaspi','карт','перевод','төле','оплатить','как платить')) return '💳 <b>Оплата:</b><br>• Kaspi - самый удобный<br>• Картой<br>• Переводом<br><br>В Астане можно при получении, в другие города - предоплата. Всё честно и безопасно!';
+      if(has('заказ','купить','оформить','корзин','себет','тапсырыс','заказать','хочу')) return '🛒 <b>Как заказать - это легко:</b><br>1. Выбери товар и нажми «В корзинку»<br>2. Нажми на 🛒 сверху<br>3. Нажми «Заказать в WhatsApp»<br>4. Напиши имя и город - и всё!<br><br>Мы ответим и подтвердим заказ ❤️';
+      if(has('наличи','есть ли','в наличии','осталось','бар ма','есть')) return '👕 <b>В наличии сейчас:</b><br>✅ Худи «TAU Spirit» - есть все размеры<br>✅ Футболка «Campus» - есть<br>✅ Кепка TAU Classic - есть<br>✅ Набор первокурсника - есть<br><br>Какой товар хочешь? Скажу по размеру!';
+      if(has('возврат','обмен','поменять','не подош','вернуть','айырбас')) return '↩️ <b>Возврат и обмен:</b><br>14 дней на возврат.<br>Если не подошёл размер - поменяем бесплатно в Астане! Главное - чтобы вещь была как новая, с биркой.<br>Напиши в WhatsApp - всё решим быстро!';
+      if(has('отзыв','пікір','отзывы')) return '❤️ <b>Отзывы</b> можно оставить в блоке «Отзывы студентов» - нажми «Оставить отзыв +»!<br>Твой отзыв сразу появится на сайте. Спасибо, что делишься!';
+      if(has('адрес','где','универ','тура','место','контакт','телефон','ватсап','whatsapp','номер')) return '📍 <b>Мы тут:</b><br>Университет Туран-Астана<br>Астана, ул. Ыклас Дукенулы, 29<br>📱 TAU Store: +7 778 867 35 04<br>Напиши в WhatsApp - отвечаем каждый день!';
+      if(has('качеств','материал','ткань','тепл','состав','хлопок')) return '✨ <b>Качество - огонь!</b><br>Худи - тёплое, плотное, не садится после стирки. Футболки - хлопок, не выцветают. Проверено студентами - смотри отзывы ниже! ❤️';
+      if(has('скид','акци','промокод','дешев','бесплат')) return '🎉 <b>Скидки:</b><br>Сейчас доставка по Астане БЕСПЛАТНО при заказе от 30 000 ₸!<br>Следи за новинками - скоро будут новые дропы. Подпишись, чтобы не пропустить!';
+      if(has('кто','что это','магазин','тау','tau','туран')) return '🎓 <b>TAU Store - официальный магазин Университета Туран-Астана!</b><br>Сделано студентами для студентов. Носи свой TAU - создавай будущее! ❤️';
+      // Если не поняли - умный ответ, а не тупой
+      return 'Поняла тебя! 😊<br><br>Я лучше всего знаю про:<br>📏 <b>размер</b> - напиши «размер»<br>💰 <b>цены</b> - напиши «цены» или «сколько стоит худи»<br>🚚 <b>доставку</b> - напиши «доставка»<br>🛒 <b>заказ</b> - напиши «как заказать»<br><br>А если вопрос сложный - напиши человеку в WhatsApp, он ответит сразу 👇<br><a href="https://wa.me/77788673504" target="_blank">Открыть WhatsApp ↗️</a>';
     }
   </script>
 </body>
