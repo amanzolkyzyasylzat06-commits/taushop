@@ -376,3 +376,32 @@ footer{
 #delivery .info-card h3, #returns .info-card h3{font-size:12px !important;margin-bottom:6px}
 #delivery .info-card p, #returns .info-card p{font-size:11px !important;line-height:1.4;margin:4px 0}
 #delivery .info-card .btn, #returns .info-card .btn{font-size:11px !important;padding:7px 10px}
+
+/* ===== ИЗМЕНЕНИЯ: УБРАНЫ ТОЛЬКО ШЕЙДЕРЫ ===== */
+/* Анимации появления, движения, плавания, marquee и pulse сохранены. */
+
+/* Статичные цвета вместо переливающихся градиентов */
+.topbar{background:var(--ink);}
+.logo{background:var(--wine);}
+h1 span{background:none;color:var(--wine);-webkit-text-fill-color:var(--wine);}
+.hero-art{background:#d9d2ce;}
+.btn{background:var(--wine);}
+.btn:hover{background:#691128;}
+.product-img{background:#eceae8;}
+.filter.active{background:var(--ink);}
+footer{background:var(--ink);}
+.bot{background:var(--wine);}
+.banner{background:#f1e9eb;}
+.banner-text h2{background:none;color:var(--wine);-webkit-text-fill-color:var(--wine);}
+.banner-text h2 span{background:none;color:#8e1835;-webkit-text-fill-color:#8e1835;}
+
+/* Удаляем именно анимацию переливания shaderMove, остальные не трогаем */
+.topbar,.logo,h1 span,.hero-art,.btn,.product-img,.footer,.bot,.banner,.banner-text h2,.banner-text h2 span{
+  animation-name:none;
+}
+
+/* У кнопок и баннера остаются обычные hover/переходы и движение элементов */
+.btn{transition:background-color .25s, transform .25s, box-shadow .25s;}
+.card{transition:transform .3s, box-shadow .3s;}
+.iconbtn{transition:transform .25s,border-color .25s,color .25s;}
+.filter{transition:background-color .2s,border-color .2s,color .2s;}
